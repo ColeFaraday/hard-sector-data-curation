@@ -1,0 +1,66 @@
+format_version: 1
+key: raa__AuAu200__PHENIX__neutral_pion__70-80__run4
+observable: raa
+system: AuAu
+sqrt_s_nn: 200
+experiment: PHENIX
+particle: neutral_pion
+centrality: [70, 80]
+centrality_definition: PHENIX_AUAU_BBC_ZDC
+variant: run4
+acceptance: { eta_range: [-0.35, 0.35] }
+source:
+  hepdata:
+    inspire_id: 778168
+    version: 1
+    table: Figure 2e
+    column: 0
+    location: "Data From Fig. 2 of PRL 101 (2008) 232301"
+    doi: "10.17182/hepdata.141030.v1/t10"
+  paper: "arXiv:0801.4020"
+  figure: "2"
+  inspireHEPKey: "PHENIX:2008saf"
+x: { name: pt, units: GeV }
+y: { name: raa }
+errors:
+  stat: { label: stat., note: "As HEPData labels it. Fig. 2's error bars are 'statistical and pT-uncorrelated errors' (PHENIX type A); whether this column holds the statistical part alone is not said." }
+  sys: { label: sys., note: "As HEPData labels it. Fig. 2's boxes are the pT-correlated errors (PHENIX type B); whether this column holds them alone or also the uncorrelated systematic part is not said." }
+bins:
+  - { low: 1.0, high: 1.5, value: 0.711,
+      errors: { stat: 0.0074, sys: 0.0655 } }
+  - { low: 1.5, high: 2.0, value: 0.769,
+      errors: { stat: 0.00734, sys: 0.0761 } }
+  - { low: 2.0, high: 2.5, value: 0.768,
+      errors: { stat: 0.00727, sys: 0.0816 } }
+  - { low: 2.5, high: 3.0, value: 0.795,
+      errors: { stat: 0.00871, sys: 0.0884 } }
+  - { low: 3.0, high: 3.5, value: 0.774,
+      errors: { stat: 0.0108, sys: 0.0885 } }
+  - { low: 3.5, high: 4.0, value: 0.769,
+      errors: { stat: 0.0143, sys: 0.0887 } }
+  - { low: 4.0, high: 4.5, value: 0.813,
+      errors: { stat: 0.0188, sys: 0.098 } }
+  - { low: 4.5, high: 5.0, value: 0.772,
+      errors: { stat: 0.0242, sys: 0.093 } }
+  - { low: 5.0, high: 5.5, value: 0.839,
+      errors: { stat: 0.0344, sys: 0.101 } }
+  - { low: 5.5, high: 6.0, value: 0.825,
+      errors: { stat: 0.046, sys: 0.099 } }
+  - { low: 6.0, high: 6.5, value: 0.834,
+      errors: { stat: 0.0598, sys: 0.1 } }
+  - { low: 6.5, high: 7.0, value: 0.807,
+      errors: { stat: 0.0789, sys: 0.0965 } }
+  - { low: 7.0, high: 7.5, value: 0.841,
+      errors: { stat: 0.0991, sys: 0.1 } }
+  - { low: 7.5, high: 8.0, value: 0.74,
+      errors: { stat: 0.0816, sys: 0.0926 } }
+  - { low: 8.0, high: 8.5, value: 0.667,
+      errors: { stat: 0.0909, sys: 0.0827 } }
+  - { low: 8.5, high: 9.0, value: 0.774,
+      errors: { stat: 0.115, sys: 0.0973 } }
+  - { low: 9.0, high: 9.5, value: 0.693,
+      errors: { stat: 0.135, sys: 0.0879 } }
+  - { low: 9.5, high: 10.0, value: 0.607,
+      errors: { stat: 0.153, sys: 0.0785 } }
+  - { low: 10.0, high: 12.0, value: 0.622,
+      errors: { stat: 0.111, sys: 0.0897 } }

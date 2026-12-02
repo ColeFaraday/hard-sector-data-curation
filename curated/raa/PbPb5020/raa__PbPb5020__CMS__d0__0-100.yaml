@@ -1,0 +1,57 @@
+format_version: 1
+key: raa__PbPb5020__CMS__d0__0-100
+observable: raa
+system: PbPb
+sqrt_s_nn: 5020
+experiment: CMS
+particle: d0
+centrality: [0, 100]
+centrality_definition: CMS_HF_ENERGY
+acceptance: { y_range: [-1.0, 1.0] }
+source:
+  hepdata:
+    inspire_id: 1616207
+    version: 1
+    table: Table 1
+    column: 0
+    location: Data from Figure 3
+    doi: "10.17182/hepdata.79053.v1/t1"
+  paper: "arXiv:1708.04962"
+  figure: "3"
+  inspireHEPKey: "CMS:2017qjw"
+note: "All centralities, 0-100%. Overlaps the 0-10% dataset of this record."
+x: { name: pt, units: GeV }
+y: { name: raa }
+errors:
+  stat: { label: stat, note: Statistical. }
+  sys: { label: sys, note: "Systematic, point to point." }
+  norm: { origin: paper, reference: "arXiv:1708.04962, Sec. 5; HEPData's qualifier 'GLOBAL UNCERTAINTY (TAA and LUMI)' of each column, in per cent", relative: [-0.046, 0.041], note: "The R_AA's global uncertainty, copied from HEPData's qualifier, minus side first. The paper gives its parts separately (Sec. 5): Pb-Pb +3.6%/-4.1% for 0-100% and +2.9%/-3.7% for 0-10% (minimum-bias selection efficiency 2%, branching fraction 1.0%, T_AA +2.8%/-3.4% and +1.9%/-3.0%), pp 2.5% (luminosity 2.3%, branching fraction 1.0%); for R_AA no cancellation between pp and Pb-Pb is assumed." }
+bins:
+  - { low: 2.0, high: 3.0, value: 0.723,
+      errors: { stat: 0.097, sys: 0.137, norm: [-0.033258, 0.029643] } }
+  - { low: 3.0, high: 4.0, value: 0.573,
+      errors: { stat: 0.052, sys: 0.105, norm: [-0.026358, 0.023493] } }
+  - { low: 4.0, high: 5.0, value: 0.387,
+      errors: { stat: 0.026, sys: 0.066, norm: [-0.017802, 0.015867] } }
+  - { low: 5.0, high: 6.0, value: 0.282,
+      errors: { stat: 0.022, sys: 0.048, norm: [-0.012972, 0.011562] } }
+  - { low: 6.0, high: 8.0, value: 0.319,
+      errors: { stat: 0.02, sys: 0.054, norm: [-0.014674, 0.013079] } }
+  - { low: 8.0, high: 10.0, value: 0.258,
+      errors: { stat: 0.015, sys: 0.043, norm: [-0.011868, 0.010578] } }
+  - { low: 10.0, high: 12.5, value: 0.307,
+      errors: { stat: 0.019, sys: 0.051, norm: [-0.014122, 0.012587] } }
+  - { low: 12.5, high: 15.0, value: 0.337,
+      errors: { stat: 0.025, sys: 0.056, norm: [-0.015502, 0.013817] } }
+  - { low: 15.0, high: 20.0, value: 0.353,
+      errors: { stat: 0.029, sys: 0.064, norm: [-0.016238, 0.014473] } }
+  - { low: 20.0, high: 25.0, value: 0.455,
+      errors: { stat: 0.044, sys: 0.081, norm: [-0.02093, 0.018655] } }
+  - { low: 25.0, high: 30.0, value: 0.513,
+      errors: { stat: 0.041, sys: 0.096, norm: [-0.023598, 0.021033] } }
+  - { low: 30.0, high: 40.0, value: 0.613,
+      errors: { stat: 0.048, sys: 0.11, norm: [-0.028198, 0.025133] } }
+  - { low: 40.0, high: 60.0, value: 0.755,
+      errors: { stat: 0.039, sys: 0.131, norm: [-0.03473, 0.030955] } }
+  - { low: 60.0, high: 100.0, value: 0.814,
+      errors: { stat: 0.059, sys: 0.149, norm: [-0.037444, 0.033374] } }

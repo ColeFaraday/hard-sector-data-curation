@@ -1,0 +1,45 @@
+format_version: 1
+key: raa__AuAu200__STAR__neutral_pion__0-20
+observable: raa
+system: AuAu
+sqrt_s_nn: 200
+experiment: STAR
+particle: neutral_pion
+centrality: [0, 20]
+centrality_definition: STAR_AUAU_TPC_MULTIPLICITY
+source:
+  hepdata:
+    inspire_id: 825863
+    version: 1
+    table: Figure 9
+    column: 0
+    location: Data from Figure 9
+    doi: "10.17182/hepdata.96845.v1/t20"
+  paper: "arXiv:0907.2721"
+  figure: "9"
+  inspireHEPKey: "STAR:2009fqa"
+x: { name: pt, units: GeV }
+y: { name: raa }
+errors:
+  stat: { label: stat, note: "Statistical, the vertical lines of Fig. 9." }
+  sys: { label: syst, note: "Point-to-point systematic, the solid lines of Fig. 9 (arXiv:0907.2721, Fig. 9 caption)." }
+  norm: { origin: paper, reference: "arXiv:0907.2721, Fig. 9 caption", relative: 0.14, note: "The normalisation of the pp reference, 14%. The band of Fig. 9 also holds the uncertainty of N_bin, which the paper does not give as a number; it is not included." }
+bins:
+  - { low: 0.9, high: 1.2, centre: 1.033, value: 0.3173,
+      errors: { stat: 0.1195, sys: 0.202, norm: 0.044422 } }
+  - { low: 1.2, high: 1.5, centre: 1.335, value: 0.2156,
+      errors: { stat: 0.0584, sys: 0.0738, norm: 0.030184 } }
+  - { low: 1.5, high: 2.0, centre: 1.713, value: 0.3327,
+      errors: { stat: 0.058, sys: 0.1481, norm: 0.046578 } }
+  - { low: 2.0, high: 2.5, centre: 2.218, value: 0.2158,
+      errors: { stat: 0.0449, sys: 0.0847, norm: 0.030212 } }
+  - { low: 2.5, high: 3.5, centre: 2.894, value: 0.2754,
+      errors: { stat: 0.0369, sys: 0.1186, norm: 0.038556 } }
+  - { low: 3.5, high: 5.0, centre: 4.063, value: 0.2127,
+      errors: { stat: 0.039, sys: 0.0613, norm: 0.029778 } }
+  - { low: 5.0, high: 7.0, centre: 5.744, value: 0.2464,
+      errors: { stat: 0.0293, sys: 0.0446, norm: 0.034496 } }
+  - { low: 7.0, high: 9.0, centre: 7.793, value: 0.2011,
+      errors: { stat: 0.0615, sys: 0.0621, norm: 0.028154 } }
+  - { low: 9.0, high: 12.0, centre: 10.135, value: 0.2026,
+      errors: { stat: 0.0873, sys: 0.0862, norm: 0.028364 } }
