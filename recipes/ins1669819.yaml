@@ -1,0 +1,29 @@
+# ALICE, D0, D+, D*+ and Ds+ production in Pb-Pb collisions at 5.02 TeV (arXiv:1804.09083,
+# HEPData ins1669819 v1): the prompt D0 R_AA.
+#
+# Not curated: the yields (Tables 1-12), the meson ratios (Tables 13-24), the D+, D*+ and
+# Ds+ R_AA, the average D R_AA (Tables 29, 34, 39; 2.76 TeV Table 40) and the ratios to the
+# charged-hadron R_AA (Tables 41-43).
+
+record: { inspire_id: 1669819, version: 1 }
+paper: "arXiv:1804.09083"
+experiment: ALICE
+particle: d0
+sqrt_s_nn: 5020
+system: PbPb
+observable: raa
+acceptance: { y_range: [-0.5, 0.5] }
+centrality_definition: ALICE_V0M
+
+datasets:
+  - { table: Table 25, column: 0, centrality: [0, 10] }
+  - { table: Table 30, column: 0, centrality: [30, 50] }
+  - { table: Table 35, column: 0, centrality: [60, 80] }
+
+errors:
+  stat:
+    note: "Statistical."
+  sys:
+    note: "Systematic, asymmetric."
+  norm:
+    note: "HEPData's 'global normalization uncertainty', given in per cent and the same for every point of a class."

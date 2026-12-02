@@ -1,0 +1,37 @@
+# STAR, centrality and pT dependence of D0 production at mid-rapidity in Au+Au collisions at
+# 200 GeV (arXiv:1812.10224, HEPData ins1711377 v3): the D0 R_AA of Fig. 31.
+#
+# Not curated: the spectra, cross sections, D0bar/D0, R_CP and the fit parameters.
+#
+# Not curated, said here: the R_AA normalisation. Fig. 31 shows boxes for N_bin and for the
+# pp inelastic cross section without numbers. Table V gives N_bin as 2.8% for 0-10%; the
+# paper's Table I lists N_bin for 10-20% and 20-40% but not for the 10-40% and 40-80%
+# classes of the R_AA, so none is typed in.
+#
+# The x of each point is <pT> with no bin edges, and HEPData gives no units (GeV/c in the
+# paper). The first two and last two points use an extrapolated pp reference (Fig. 31
+# caption). D0 means (D0 + D0bar)/2. HEPData names each column's class in a qualifier called
+# `$p_T$`.
+
+record: { inspire_id: 1711377, version: 3 }
+paper: "arXiv:1812.10224"
+experiment: STAR
+particle: d0
+sqrt_s_nn: 200
+system: AuAu
+observable: raa
+acceptance: { y_range: [-1.0, 1.0] }
+centrality_definition: STAR_AUAU_TPC_MULTIPLICITY_HFT
+x_units: GeV
+figure: "31"
+
+datasets:
+  - { table: RAA, column: 0, centrality: [0, 10] }
+  - { table: RAA, column: 1, centrality: [10, 40] }
+  - { table: RAA, column: 2, centrality: [40, 80] }
+
+errors:
+  stat:
+    note: "Statistical, the error bars of Fig. 31."
+  sys:
+    note: "Systematic, the brackets of Fig. 31; asymmetric, and dominated by the pp reference (arXiv:1812.10224, Sec. on R_AA)."

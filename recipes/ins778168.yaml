@@ -1,0 +1,63 @@
+# PHENIX, suppression pattern of neutral pions at high pT in Au+Au collisions at 200 GeV
+# (arXiv:0801.4020, HEPData ins778168 v1): the pi0 R_AA of Figs. 2 and 3, from RHIC Run 4.
+#
+# Not curated: the yields (Figures 1a-e) and the pT-integrated R_AA (Figure 4).
+#
+# The same Run-4 events are in PHENIX's later R_AA (ins1127262, arXiv:1208.2254), which adds
+# Run 7; this record's datasets carry the variant `run4` so the two have different keys.
+#
+# HEPData gives `stat.` and `sys.` only. The paper splits the errors into type A
+# (pT-uncorrelated, statistical included), B (pT-correlated, the boxes of Fig. 2) and C
+# (normalisation: N_coll, and the pp normalisation), and its fit (Eq. 1) uses that split;
+# which of A and B HEPData's two columns hold is not said. The type C boxes of Fig. 2 are
+# drawn but not given as numbers, except for 0-5% (Fig. 3, "Global Systematic Uncertainty
+# +- 12%"), which is typed in below.
+#
+# HEPData gives the x axis no units; pT is in GeV/c in the paper.
+
+record: { inspire_id: 778168, version: 1 }
+paper: "arXiv:0801.4020"
+experiment: PHENIX
+particle: neutral_pion
+sqrt_s_nn: 200
+system: AuAu
+observable: raa
+variant: run4
+acceptance: { eta_range: [-0.35, 0.35] }
+centrality_definition: PHENIX_AUAU_BBC_ZDC
+x_units: GeV
+figure: "2"
+
+datasets:
+  - { table: Figure 2a, column: 0, centrality: [0, 10] }
+  - { table: Figure 2a, column: 1, centrality: [10, 20] }
+  - { table: Figure 2b, column: 0, centrality: [20, 30] }
+  - { table: Figure 2b, column: 1, centrality: [30, 40] }
+  - { table: Figure 2c, column: 0, centrality: [40, 50] }
+  - { table: Figure 2c, column: 1, centrality: [50, 60] }
+  - { table: Figure 2d, column: 0, centrality: [60, 70] }
+  - { table: Figure 2e, column: 0, centrality: [70, 80] }
+  - { table: Figure 2e, column: 1, centrality: [80, 92] }
+  - table: Figure 2a
+    column: 2
+    centrality: [0, 92]
+    note: "Minimum bias, 0-92%. Overlaps every other dataset of this record."
+  - table: Figure 3
+    column: 0
+    centrality: [0, 5]
+    figure: "3"
+    note: "Overlaps the 0-10% dataset of this record: the same events."
+
+errors:
+  stat:
+    note: "As HEPData labels it. Fig. 2's error bars are 'statistical and pT-uncorrelated errors' (PHENIX type A); whether this column holds the statistical part alone is not said."
+  sys:
+    note: "As HEPData labels it. Fig. 2's boxes are the pT-correlated errors (PHENIX type B); whether this column holds them alone or also the uncorrelated systematic part is not said."
+
+additional:
+  norm:
+    origin: paper
+    reference: "arXiv:0801.4020, Fig. 3 legend"
+    for: { table: Figure 3 }
+    relative: 0.12
+    note: "'Global Systematic Uncertainty +- 12%' of the 0-5% R_AA: PHENIX type C, the N_coll and pp normalisation together."
