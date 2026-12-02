@@ -1,0 +1,49 @@
+format_version: 1
+key: raa__AuAu200__STAR__d0__10-40
+observable: raa
+system: AuAu
+sqrt_s_nn: 200
+experiment: STAR
+particle: d0
+centrality: [10, 40]
+centrality_definition: STAR_AUAU_TPC_MULTIPLICITY_HFT
+acceptance: { y_range: [-1.0, 1.0] }
+source:
+  hepdata:
+    inspire_id: 1711377
+    version: 3
+    table: RAA
+    column: 1
+    location: Data from Figure 31
+    doi: "10.17182/hepdata.95750.v3/t5"
+  paper: "arXiv:1812.10224"
+  figure: "31"
+  inspireHEPKey: "STAR:2018zdy"
+x: { name: pt, units: GeV }
+y: { name: raa }
+errors:
+  stat: { label: Stat error, note: "Statistical, the error bars of Fig. 31." }
+  sys: { label: Sys error, note: "Systematic, the brackets of Fig. 31; asymmetric, and dominated by the pp reference (arXiv:1812.10224, Sec. on R_AA)." }
+bins:
+  - { centre: 0.242, value: 0.348,
+      errors: { stat: 0.0298, sys: [-0.167, 0.888] } }
+  - { centre: 0.728, value: 0.387,
+      errors: { stat: 0.0132, sys: [-0.123, 0.254] } }
+  - { centre: 1.22, value: 0.508,
+      errors: { stat: 0.00872, sys: [-0.123, 0.198] } }
+  - { centre: 1.71, value: 0.624,
+      errors: { stat: 0.00822, sys: [-0.133, 0.195] } }
+  - { centre: 2.21, value: 0.697,
+      errors: { stat: 0.00874, sys: [-0.15, 0.228] } }
+  - { centre: 2.71, value: 0.768,
+      errors: { stat: 0.0102, sys: [-0.172, 0.267] } }
+  - { centre: 3.36, value: 0.604,
+      errors: { stat: 0.00756, sys: [-0.14, 0.207] } }
+  - { centre: 4.36, value: 0.603,
+      errors: { stat: 0.0125, sys: [-0.139, 0.191] } }
+  - { centre: 5.37, value: 0.626,
+      errors: { stat: 0.0228, sys: [-0.154, 0.221] } }
+  - { centre: 6.59, value: 0.466,
+      errors: { stat: 0.0271, sys: [-0.125, 0.197] } }
+  - { centre: 8.64, value: 0.345,
+      errors: { stat: 0.0509, sys: [-0.145, 0.352] } }

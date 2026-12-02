@@ -1,0 +1,45 @@
+format_version: 1
+key: raa__AuAu200__STAR__neutral_pion__20-40
+observable: raa
+system: AuAu
+sqrt_s_nn: 200
+experiment: STAR
+particle: neutral_pion
+centrality: [20, 40]
+centrality_definition: STAR_AUAU_TPC_MULTIPLICITY
+source:
+  hepdata:
+    inspire_id: 825863
+    version: 1
+    table: Figure 9
+    column: 1
+    location: Data from Figure 9
+    doi: "10.17182/hepdata.96845.v1/t20"
+  paper: "arXiv:0907.2721"
+  figure: "9"
+  inspireHEPKey: "STAR:2009fqa"
+x: { name: pt, units: GeV }
+y: { name: raa }
+errors:
+  stat: { label: stat, note: "Statistical, the vertical lines of Fig. 9." }
+  sys: { label: syst, note: "Point-to-point systematic, the solid lines of Fig. 9 (arXiv:0907.2721, Fig. 9 caption)." }
+  norm: { origin: paper, reference: "arXiv:0907.2721, Fig. 9 caption", relative: 0.14, note: "The normalisation of the pp reference, 14%. The band of Fig. 9 also holds the uncertainty of N_bin, which the paper does not give as a number; it is not included." }
+bins:
+  - { low: 0.9, high: 1.2, centre: 1.033, value: 0.6404,
+      errors: { stat: 0.3274, sys: 0.3106, norm: 0.089656 } }
+  - { low: 1.2, high: 1.5, centre: 1.335, value: 0.3524,
+      errors: { stat: 0.1107, sys: 0.0958, norm: 0.049336 } }
+  - { low: 1.5, high: 2.0, centre: 1.713, value: 0.3653,
+      errors: { stat: 0.0664, sys: 0.0828, norm: 0.051142 } }
+  - { low: 2.0, high: 2.5, centre: 2.218, value: 0.4182,
+      errors: { stat: 0.0795, sys: 0.1611, norm: 0.058548 } }
+  - { low: 2.5, high: 3.5, centre: 2.894, value: 0.5488,
+      errors: { stat: 0.0802, sys: 0.1337, norm: 0.076832 } }
+  - { low: 3.5, high: 5.0, centre: 4.063, value: 0.3514,
+      errors: { stat: 0.0578, sys: 0.0883, norm: 0.049196 } }
+  - { low: 5.0, high: 7.0, centre: 5.744, value: 0.2865,
+      errors: { stat: 0.0288, sys: 0.1107, norm: 0.04011 } }
+  - { low: 7.0, high: 9.0, centre: 7.793, value: 0.2528,
+      errors: { stat: 0.0776, sys: 0.0829, norm: 0.035392 } }
+  - { low: 9.0, high: 12.0, centre: 10.135, value: 0.338,
+      errors: { stat: 0.1454, sys: 0.1355, norm: 0.04732 } }

@@ -1,0 +1,51 @@
+format_version: 1
+key: raa__PbPb5020__ALICE__d0__60-80
+observable: raa
+system: PbPb
+sqrt_s_nn: 5020
+experiment: ALICE
+particle: d0
+centrality: [60, 80]
+centrality_definition: ALICE_V0M
+acceptance: { y_range: [-0.5, 0.5] }
+source:
+  hepdata:
+    inspire_id: 1669819
+    version: 1
+    table: Table 35
+    column: 0
+    location: "Data from Figure 5 bottom left panel (red squares)"
+    doi: "10.17182/hepdata.88168.v1/t35"
+  paper: "arXiv:1804.09083"
+  inspireHEPKey: "ALICE:2018lyv"
+x: { name: pt, units: GeV }
+y: { name: raa }
+errors:
+  stat: { label: stat, note: Statistical. }
+  sys: { label: sys, note: "Systematic, asymmetric." }
+  norm: { label: "sys,sys,global normalization uncertainty", percent: true, note: "HEPData's 'global normalization uncertainty', given in per cent and the same for every point of a class." }
+bins:
+  - { low: 1.0, high: 2.0, value: 0.955,
+      errors: { stat: 0.219, sys: [-0.263, 0.216], norm: 0.054435 } }
+  - { low: 2.0, high: 3.0, value: 0.783,
+      errors: { stat: 0.081, sys: [-0.124, 0.108], norm: 0.044631 } }
+  - { low: 3.0, high: 4.0, value: 0.773,
+      errors: { stat: 0.066, sys: [-0.11, 0.102], norm: 0.044061 } }
+  - { low: 4.0, high: 5.0, value: 0.691,
+      errors: { stat: 0.067, sys: [-0.099, 0.095], norm: 0.039387 } }
+  - { low: 5.0, high: 6.0, value: 0.592,
+      errors: { stat: 0.066, sys: [-0.084, 0.083], norm: 0.033744 } }
+  - { low: 6.0, high: 7.0, value: 0.73,
+      errors: { stat: 0.08, sys: [-0.102, 0.1], norm: 0.04161 } }
+  - { low: 7.0, high: 8.0, value: 0.727,
+      errors: { stat: 0.113, sys: 0.099, norm: 0.041439 } }
+  - { low: 8.0, high: 10.0, value: 0.572,
+      errors: { stat: 0.079, sys: [-0.072, 0.071], norm: 0.032604 } }
+  - { low: 10.0, high: 12.0, value: 0.675,
+      errors: { stat: 0.134, sys: 0.083, norm: 0.038475 } }
+  - { low: 12.0, high: 16.0, value: 0.623,
+      errors: { stat: 0.141, sys: 0.076, norm: 0.035511 } }
+  - { low: 16.0, high: 24.0, value: 0.598,
+      errors: { stat: 0.226, sys: [-0.093, 0.094], norm: 0.034086 } }
+  - { low: 24.0, high: 36.0, value: 0.809,
+      errors: { stat: 0.376, sys: 0.122, norm: 0.046113 } }
