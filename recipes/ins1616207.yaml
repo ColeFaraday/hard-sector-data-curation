@@ -1,0 +1,38 @@
+# CMS, nuclear modification factor of D0 mesons in Pb-Pb collisions at 5.02 TeV
+# (arXiv:1708.04962, HEPData ins1616207 v1): the D0 R_AA of Fig. 3.
+#
+# Not curated: the pp cross section and the Pb-Pb yields over T_AA (Tables 2-3).
+#
+# D0 means (D0 + D0bar)/2. The global uncertainty is in each column's qualifier
+# ("GLOBAL UNCERTAINTY (TAA and LUMI)"), which the build does not read, so it is typed in.
+
+record: { inspire_id: 1616207, version: 1 }
+paper: "arXiv:1708.04962"
+experiment: CMS
+particle: d0
+sqrt_s_nn: 5020
+system: PbPb
+observable: raa
+acceptance: { y_range: [-1.0, 1.0] }
+centrality_definition: CMS_HF_ENERGY
+figure: "3"
+
+datasets:
+  - { table: Table 1, column: 1, centrality: [0, 10] }
+  - table: Table 1
+    column: 0
+    centrality: [0, 100]
+    note: "All centralities, 0-100%. Overlaps the 0-10% dataset of this record."
+
+errors:
+  stat:
+    note: "Statistical."
+  sys:
+    note: "Systematic, point to point."
+
+additional:
+  norm:
+    origin: paper
+    reference: "arXiv:1708.04962, Sec. 5; HEPData's qualifier 'GLOBAL UNCERTAINTY (TAA and LUMI)' of each column, in per cent"
+    relative: { "0-10": [-0.043, 0.036], "0-100": [-0.046, 0.041] }
+    note: "The R_AA's global uncertainty, copied from HEPData's qualifier, minus side first. The paper gives its parts separately (Sec. 5): Pb-Pb +3.6%/-4.1% for 0-100% and +2.9%/-3.7% for 0-10% (minimum-bias selection efficiency 2%, branching fraction 1.0%, T_AA +2.8%/-3.4% and +1.9%/-3.0%), pp 2.5% (luminosity 2.3%, branching fraction 1.0%); for R_AA no cancellation between pp and Pb-Pb is assumed."

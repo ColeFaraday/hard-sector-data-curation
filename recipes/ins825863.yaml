@@ -1,0 +1,39 @@
+# STAR, neutral pion production in Au+Au collisions at 200 GeV (arXiv:0907.2721, HEPData
+# ins825863 v1): the pi0 R_AA of Fig. 9.
+#
+# Not curated: the invariant-mass and efficiency figures (1-5), the yields (Figure 6), the
+# ratios to other pion measurements (Figure 7) and R_CP (Figure 8).
+#
+# Not curated, said here: the N_bin part of the R_AA normalisation. Fig. 9 shows a band "of
+# N_bin and the normalization uncertainty in p+p collisions of 14%"; the paper gives the
+# 14% but no N_bin uncertainty per class, so only the pp part is typed in below.
+#
+# The pp reference is a parameterisation of STAR's charged-pion spectrum (Sec. on R_AA).
+
+record: { inspire_id: 825863, version: 1 }
+paper: "arXiv:0907.2721"
+experiment: STAR
+particle: neutral_pion
+sqrt_s_nn: 200
+system: AuAu
+observable: raa
+centrality_definition: STAR_AUAU_TPC_MULTIPLICITY
+figure: "9"
+
+datasets:
+  - { table: Figure 9, column: 0, centrality: [0, 20] }
+  - { table: Figure 9, column: 1, centrality: [20, 40] }
+  - { table: Figure 9, column: 2, centrality: [40, 80] }
+
+errors:
+  stat:
+    note: "Statistical, the vertical lines of Fig. 9."
+  sys:
+    note: "Point-to-point systematic, the solid lines of Fig. 9 (arXiv:0907.2721, Fig. 9 caption)."
+
+additional:
+  norm:
+    origin: paper
+    reference: "arXiv:0907.2721, Fig. 9 caption"
+    relative: 0.14
+    note: "The normalisation of the pp reference, 14%. The band of Fig. 9 also holds the uncertainty of N_bin, which the paper does not give as a number; it is not included."

@@ -17,7 +17,7 @@ ALICE_V0M:
   quantity: charged_multiplicity
   detector: "V0A and V0C scintillator arrays, the sum of the two amplitudes (V0M)"
   eta_range: [[2.8, 5.1], [-3.7, -1.7]]
-  reference: "arXiv:1802.09145 (Pb-Pb centrality, V0A+V0C amplitudes; analysis limited to 0-80%); arXiv:1804.02944 (same estimator for v_n); V0 acceptance from arXiv:1301.4361"
+  reference: "arXiv:1802.09145 (Pb-Pb centrality, V0A+V0C amplitudes; analysis limited to 0-80%); arXiv:1804.09083 (D mesons, the sum of the V0 amplitudes); arXiv:1804.02944 (same estimator for v_n); V0 acceptance from arXiv:1301.4361"
   note: "The V0 amplitude is proportional to the number of charged tracks in its acceptance (arXiv:1804.02944). That paper gives the V0C window as -3.6 < eta < -1.7; arXiv:1301.4361 gives -3.7 < eta < -1.7, which is used here."
 
 ALICE_PPB_NSD:
@@ -49,7 +49,7 @@ CMS_HF_ENERGY:
   quantity: transverse_energy
   detector: "both hadron forward (HF) calorimeters"
   eta_range: [[-5.2, -2.9], [2.9, 5.2]]
-  reference: "arXiv:1611.01664 (centrality from the total E_T in both HF calorimeters); arXiv:1702.00630 (same estimator for v_n; HF covers 2.9 < |eta| < 5.2 on either side)"
+  reference: "arXiv:1611.01664 (centrality from the total E_T in both HF calorimeters); arXiv:1708.04962 (D0, the same); arXiv:1702.00630 (same estimator for v_n; HF covers 2.9 < |eta| < 5.2 on either side)"
   note: "Classes are percentages of the total hadronic cross section. For the 0-100% class the paper corrects an event selection efficiency of 99 +- 2%."
 
 CMS_HF_ENERGY_2760:
@@ -87,6 +87,20 @@ STAR_AUAU_TPC_MULTIPLICITY:
   experiment: STAR
   quantity: charged_multiplicity
   detector: "the Time Projection Chamber (TPC), charged-particle multiplicity"
-  reference: "nucl-ex/0305015 (centrality selection follows STAR's 130 GeV high-pT spectra paper; minimum bias is 97 +- 3% of the geometric cross section)"
+  reference: "nucl-ex/0305015 (centrality selection follows STAR's 130 GeV high-pT spectra paper; minimum bias is 97 +- 3% of the geometric cross section); arXiv:0907.2721 (pi0: charged-particle multiplicity at mid-rapidity from the TPC)"
   note: "The 200 GeV paper does not restate the estimator; it refers to the 130 GeV analysis, whose selection is on the TPC charged-particle multiplicity. Its eta window is not given in the 200 GeV paper."
 
+PHENIX_AUAU_BBC_ZDC:
+  experiment: PHENIX
+  quantity: charged_multiplicity
+  detector: "Beam-Beam Counters (BBC), the number of charged particles in them, correlated with the energy in the Zero Degree Calorimeters (ZDC)"
+  eta_range: [[3.0, 3.9], [-3.9, -3.0]]
+  reference: "arXiv:0801.4020 (centrality from the correlation of the BBC charged-particle count, 3.0 < |eta| < 3.9, with the ZDC energy, and a Glauber Monte Carlo)"
+  note: "The Run-4 estimator; the ZDC sits at zero degrees and has no eta window of its own in the paper."
+
+STAR_AUAU_TPC_MULTIPLICITY_HFT:
+  experiment: STAR
+  quantity: charged_multiplicity
+  detector: "the Time Projection Chamber (TPC), the raw global-track multiplicity"
+  eta_range: [[-0.5, 0.5]]
+  reference: "arXiv:1812.10224 (Sec. II C: raw global-track multiplicity at |eta| < 0.5, corrected for the VPD trigger inefficiency with a Glauber Monte Carlo)"
